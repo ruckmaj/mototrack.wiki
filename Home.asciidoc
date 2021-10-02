@@ -2,14 +2,11 @@ Welcome to the mototrack wiki!
 
 
 CSV Data Format
-
-> DEVICE : INT
-> TIMESTAMP: INT
-> DATA TYPE : INT
-> POS_LAT : FLOAT
-> POS_LONG : FLOAT
-> DATA : STRING
-
-
+* DEVICE : INT
+* TIMESTAMP: INT
+* DATA TYPE : INT
+* POS_LAT : FLOAT
+* POS_LONG : FLOAT
+* DATA : STRING
 
 
